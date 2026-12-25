@@ -2,3 +2,4 @@ pytest
 openai
 python-dotenv
 numpy
+redis
